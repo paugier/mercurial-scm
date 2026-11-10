@@ -150,6 +150,9 @@ def test_global_options(pages):
     commands = [page for page in pages if page.startswith("commands/")]
     assert commands
     for page in commands:
+        if "provided by multiple sources" in pages[page]:
+            # command disambiguation page
+            continue
         assert ".. rubric:: Options\n\n" in pages[page], page
         assert (
             "Every command also accepts the "
