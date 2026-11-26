@@ -38,6 +38,7 @@ To report bugs or file feature requests, use the following links:
 | <mercurial-security@lists.mercurial-scm.org>  | Reporting and discussing security issues     | [information](https://lists.mercurial-scm.org/mailman/listinfo/mercurial-security)                                                                            |
 
 The archives of `mercurial-security` are only available to its members and subscriptions
-are moderated, so that security issues can be discussed privately.
+are moderated, so that security issues can be discussed privately. See the
+[security policy](./security.md) for how to report them.
 
 The other lists are listed on <https://lists.mercurial-scm.org/>.

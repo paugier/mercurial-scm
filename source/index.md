@@ -138,6 +138,7 @@ hidden:
 maxdepth: 2
 ---
 steering-committee.md
+security.md
 code-of-conduct.md
 contribute-website.md
 ```
