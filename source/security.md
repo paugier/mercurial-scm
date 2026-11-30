@@ -40,8 +40,9 @@ doable.
 
 ## Security advisories
 
-Identifiers are numbered in the order of the releases fixing the issues, within the year
-of the first release containing the fix.
+Identifiers are numbered within the year of the first release containing the fix, usually
+in the order of the releases. Some numbers may be reserved in advance for issues which
+are still under embargo: they are listed as placeholders until their fix is released.
 
 ```{list-table}
 ---
@@ -51,6 +52,27 @@ header-rows: 1
   - CVE
   - Summary
   - Fixed in
+* - <a id="HG-SA-2026-05" href="#HG-SA-2026-05">HG-SA-2026-05</a>
+  - [CVE-2026-124851](https://www.cve.org/CVERecord?id=CVE-2026-124851)
+  - Vulnerabilities in the vendored zstd library and in the dependencies of the Rust
+    extensions (RUSTSEC-2026-0391, RUSTSEC-2026-0395 to RUSTSEC-2026-0406)
+  - [7.2.5](./relnotes/7.2.md)
+* - <a id="HG-SA-2026-04" href="#HG-SA-2026-04">HG-SA-2026-04</a>
+  - —
+  - Under embargo, the details will be published with the fix
+  - [7.2.6 (upcoming)](./news/2026/0008-upcoming-7.2.6.md)
+* - <a id="HG-SA-2026-03" href="#HG-SA-2026-03">HG-SA-2026-03</a>
+  - —
+  - Under embargo, the details will be published with the fix
+  - [7.2.6 (upcoming)](./news/2026/0008-upcoming-7.2.6.md)
+* - <a id="HG-SA-2026-02" href="#HG-SA-2026-02">HG-SA-2026-02</a>
+  - —
+  - Under embargo, the details will be published with the fix
+  - [7.2.6 (upcoming)](./news/2026/0008-upcoming-7.2.6.md)
+* - <a id="HG-SA-2026-01" href="#HG-SA-2026-01">HG-SA-2026-01</a>
+  - —
+  - Under embargo, the details will be published with the fix
+  - [7.2.6 (upcoming)](./news/2026/0008-upcoming-7.2.6.md)
 * - <a id="HG-SA-2025-02" href="#HG-SA-2025-02">HG-SA-2025-02</a>
   - —
   - Vulnerability in the vendored zstd library, fixed by upgrading to python-zstandard
