@@ -18,4 +18,7 @@ separately. Since Mercurial 7.2, `HGZSTDPOLICY=system` switches to the system's 
 This release also brings better checks of incoming data with `server.validate`, support
 for Python 3.15, and many bug fixes.
 
+Another, larger security release is coming very soon: packagers should read
+[the announcement of Mercurial 7.2.6](./0008-upcoming-7.2.6.md) and update to 7.2.5 now.
+
 See the [release notes](../../relnotes/7.2) for details.
