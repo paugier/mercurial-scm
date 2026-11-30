@@ -949,20 +949,22 @@ files = [
 
 [[package]]
 name = "mercurial"
-version = "7.2.4"
+version = "7.2.5"
 requires_python = ">=3.9"
 summary = "Fast scalable distributed SCM (revision control, version control) system"
 groups = ["web"]
 files = [
-    {file = "mercurial-7.2.4-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:afbf0386d74f534db47bc79c7faa2f2ac56c94eb8d6c1987a657062345b598aa"},
-    {file = "mercurial-7.2.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:851e0e7036e75157a1cd517799a2e727b3ec6295a3a59c5667ad7004f121b317"},
-    {file = "mercurial-7.2.4-cp311-cp311-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:17b18abaee2e3aec08b51782e78079b9f1394156d14622fe31796321d15589db"},
-    {file = "mercurial-7.2.4-cp311-cp311-musllinux_1_2_i686.whl", hash = "sha256:1d0ed47394c5c09c9e51cf278e7664e7db26fc133897b528f6152fdd38e46cea"},
-    {file = "mercurial-7.2.4-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:fbe1e50ee1ae8bed0077d38442f3b2570a1dc495241bf70587d70e658eddf6a6"},
-    {file = "mercurial-7.2.4-cp311-cp311-win32.whl", hash = "sha256:d52e1e15029f3172cc215e067a4511a6e62a2895460a346124a47e570a774dae"},
-    {file = "mercurial-7.2.4-cp311-cp311-win_amd64.whl", hash = "sha256:794e17795fbb17f70a76bc844ede4328b8660319b35d1bc6fbcfdbe761f4a5e9"},
-    {file = "mercurial-7.2.4-cp311-cp311-win_arm64.whl", hash = "sha256:2f0d14b15a03eaa7142bfc90bb64c9151824d59650164f8c109a909db7931d7e"},
-    {file = "mercurial-7.2.4.tar.gz", hash = "sha256:85839e0f39e6cb893a88932aa36ef661759f3c5c5de4551ad26bd9df53cb71a2"},
+    {file = "mercurial-7.2.5-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:2880e855f51cf18f8a6d20078ba8a7f36ad0705b77724459acb970ccad2e54f1"},
+    {file = "mercurial-7.2.5-cp311-cp311-manylinux2010_i686.manylinux2014_i686.manylinux_2_12_i686.manylinux_2_17_i686.whl", hash = "sha256:150cc2bfbc7c98170c114760a0db56de153c3e4b42de4c91574d750a516e1311"},
+    {file = "mercurial-7.2.5-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:400922118267adcac90f88771fae8cf08d2d14bf144e2435dd6fadde553f737b"},
+    {file = "mercurial-7.2.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:bedadf98cb6d449b3a4c8e05216ee95533343c14d3143a817c03aea25dcf1118"},
+    {file = "mercurial-7.2.5-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:7889bd64540ed57cf2e9b1c0b763020c35be6240f07c5be1d784902d774d684b"},
+    {file = "mercurial-7.2.5-cp311-cp311-musllinux_1_2_i686.whl", hash = "sha256:b3da11eb40e6c754ca7748bffa629e1e31a1679039398ee3fd036b9c7f2620e5"},
+    {file = "mercurial-7.2.5-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:685c92fc6d519aaf2bb777db3d13a53589e9b33f8f743401c7c3d3fb33894fdb"},
+    {file = "mercurial-7.2.5-cp311-cp311-win32.whl", hash = "sha256:217ce0136561d099a9cdbe9dc563cf8d43ae843f85096f552cc3868f5cc47d77"},
+    {file = "mercurial-7.2.5-cp311-cp311-win_amd64.whl", hash = "sha256:b3130e2b970694961038b305200941fce741fe110134cc5a42813e8362e5559d"},
+    {file = "mercurial-7.2.5-cp311-cp311-win_arm64.whl", hash = "sha256:ea18e2fa0f715ba3135b479a77b11ce2fbede26a51483693f04c6ae49bca9c79"},
+    {file = "mercurial-7.2.5.tar.gz", hash = "sha256:717da551ddd9feb301454cd9a24623122c15d5d1929a55b71afd8ae0c0b9e239"},
 ]
 
 [[package]]
