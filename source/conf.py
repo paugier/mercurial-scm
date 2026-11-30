@@ -151,7 +151,9 @@ html_js_files = ["version-icon.js"]
 html_copy_source = False
 html_show_sourcelink = False
 
-# copybutton_selector = "div:not(.output) > div.highlight pre"
+# Blocks with the `no-copybutton` class get no copy button, for example the
+# demonstrations of how to break a repository.
+copybutton_selector = "div:not(.no-copybutton) > div.highlight pre"
 # Shell examples (`hg help` included) show the commands after a `$ ` prompt,
 # followed by their output: only copy the commands, without the prompt. Blocks
 # without any prompt are copied as they are.

@@ -50,7 +50,10 @@ becomes damaged. The primary file here is `.hg/dirstate`. This file contains poi
 the parent revision and information about all the files currently tracked in the working
 directory. Corruption looks something like this:
 
-```shell
+```{code-block} shell
+---
+class: no-copybutton
+---
 $ hg st
 M foo
 A bar
@@ -106,7 +109,10 @@ This is corruption that involves the project history, specifically the files in
 `.hg/store`. This can happen in a number of ways, most often through user error (for
 instance deleting all files with `foo.c` in their name). For example:
 
-```shell
+```{code-block} shell
+---
+class: no-copybutton
+---
 $ hg verify
 checking changesets
 checking manifests
