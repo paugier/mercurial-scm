@@ -22,7 +22,7 @@ image:build:
     - if: '$CI_PIPELINE_SOURCE == "schedule"'
     - if: '$CI_BUILD_IMAGES == "1"'
   image:
-    name: gcr.io/kaniko-project/executor@sha256:2562c4fe551399514277ffff7dcca9a3b1628c4ea38cb017d7286dc6ea52f4cd
+    name: ghcr.io/osscontainertools/kaniko@sha256:b3cadc638a5b0a7e8ae7b3b76704821b2b5f191163222da401283541c8fa2d41 # v1.29.2-debug
     entrypoint: [ "" ]
   before_script:
     - ""
