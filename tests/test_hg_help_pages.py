@@ -222,6 +222,8 @@ def test_command_disambiguation_pages(pages):
     assert "commands/uncommit.rst" in disambiguation_pages
     assert "commands/evolve.split.rst" in pages
     assert "commands/evolve.uncommit.rst" in pages
+    assert "</help/commands/split.split>" in pages["extensions/split.rst"]
+    assert "</help/commands/evolve.split>" in pages["extensions/evolve.rst"]
 
 
 def test_indexes(data, pages):
