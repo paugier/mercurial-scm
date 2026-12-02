@@ -124,3 +124,7 @@ class HelpData:
     @functools.cached_property
     def extension_pages(self) -> dict[str, str]:
         return {e.name: e.page for e in self.extensions}
+
+    @functools.cached_property
+    def disambiguation_pages(self) -> dict[str, str]:
+        return {d.name: d.page for d in self.disambiguations}
