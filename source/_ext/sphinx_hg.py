@@ -19,6 +19,8 @@ def resolve(text: str, data: HelpData) -> tuple[str | None, bool]:
     extension and possibly followed by an anchor, or None when there is nothing
     to link to. The second value tells if a page should have been found.
 
+    >>> resolve("amend", data)
+    ('help/commands/amend', True)
     >>> resolve("commit --amend", data)
     ('help/commands/commit', True)
     >>> resolve("help config.merge-tools", data)
@@ -32,6 +34,9 @@ def resolve(text: str, data: HelpData) -> tuple[str | None, bool]:
 
     if words[0] != "help" or len(words) == 1:
         page = data.command_pages.get(words[0])
+        if page is not None:
+            return f"help/commands/{page}", True
+        page = data.disambiguation_pages.get(words[0])
         if page is not None:
             return f"help/commands/{page}", True
         return None, words[0] not in data.undocumented
