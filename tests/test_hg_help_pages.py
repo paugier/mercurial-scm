@@ -208,6 +208,22 @@ def test_extension_pages(data, pages):
     )
 
 
+def test_command_disambiguation_pages(pages):
+    commands = [page for page in pages if page.startswith("commands/")]
+    assert commands
+    disambiguation_pages = set()
+    for page in commands:
+        if "provided by multiple sources" not in pages[page]:
+            continue
+        assert ".. rubric:: Sources\n\n" in pages[page]
+        assert pages[page].count("- :doc:`") > 1
+        disambiguation_pages.add(page)
+    assert "commands/split.rst" in disambiguation_pages
+    assert "commands/uncommit.rst" in disambiguation_pages
+    assert "commands/evolve.split.rst" in pages
+    assert "commands/evolve.uncommit.rst" in pages
+
+
 def test_indexes(data, pages):
     assert "```{rubric} Repository creation\n```" in pages["commands.md"]
     assert "- [clone](./commands/clone.rst): make a copy" in pages["commands.md"]
