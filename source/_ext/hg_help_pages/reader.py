@@ -366,6 +366,15 @@ def collect() -> HelpData:
     disambiguations = []
     for name, commands in duplicated_commands.items():
         for command in commands:
+            for extension in extensions:
+                # command list for each extension should refer directly to the
+                # extension's version of the command (very hacky, but it works)
+                if extension.name == command.extension:
+                    extension.rst = extension.rst.replace(
+                        f"</help/commands/{command.page}>",
+                        f"</help/commands/{extension.name}.{command.page}>",
+                    )
+            # we prefix the command's name with the extension to disambiguate
             command.name = f"{command.extension}.{command.name}"
         disambiguation = _step(
             f"disambiguation page for {name!r}",
