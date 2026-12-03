@@ -6,6 +6,8 @@ tags: [security]
 
 # Upcoming security release
 
+**Update: Mercurial 7.2.6 is out, see [its announcement](./0009-release-7.2.6.md).**
+
 We are aware of serious vulnerabilities in Mercurial that may impact other systems.
 
 We are preparing Mercurial 7.2.6, which will be released on Thursday Dec 3rd, 14:00 UTC.
