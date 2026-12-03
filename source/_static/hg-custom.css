@@ -37,3 +37,38 @@ span[id$="-badge-marker"] {
 :where(img[width][height]) {
     height: auto;
 }
+
+/* Announcement banner, made dismissible by announcement.js */
+/* The theme pads the banner by 12.5% on each side, but only by 2% on narrow
+   screens: leave room for the close button there. */
+@media (max-width: 991.98px) {
+    .bd-header-announcement {
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+}
+
+.hg-announcement-close {
+    position: absolute;
+    top: 50%;
+    right: 0.75rem;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    color: inherit;
+    font-size: 1.5rem;
+    line-height: 1;
+    padding: 0.25rem 0.5rem;
+    cursor: pointer;
+}
+
+.hg-announcement-dismissed .bd-header-announcement {
+    display: none;
+}
+
+/* The theme makes the sticky sidebars as tall as the window, which pushes their
+   bottom out of view while the banner is visible above them. */
+.bd-sidebar-primary {
+    height: calc(100vh - var(--hg-announcement-offset, 0px));
+    max-height: calc(100vh - var(--hg-announcement-offset, 0px));
+}

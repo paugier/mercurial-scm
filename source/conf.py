@@ -9,6 +9,7 @@
 # taken from https://github.com/executablebooks/myst-nb
 # see also https://github.com/executablebooks/sphinx-book-theme/blob/master/docs/conf.py
 
+import hashlib
 import os
 import sys
 
@@ -121,6 +122,16 @@ html_title = ""
 html_theme = "sphinx_book_theme"
 html_favicon = "_static/logo-droplets.svg"
 
+# Shown at the top of every page, and dismissible by visitors (see
+# _static/announcement.js). Set it to None to remove the banner.
+announcement = (
+    "⚠️ Mercurial 7.2.6 is a critical security release: "
+    '<a href="https://www.mercurial-scm.org/news/2026/0009-release-7.2.6">'
+    "all users should upgrade immediately</a>."
+)
+# Visitors who dismissed an announcement see the next one, whose text differs.
+announcement_id = hashlib.sha256((announcement or "").encode()).hexdigest()[:16]
+
 html_theme_options = {
     "repository_url": "https://foss.heptapod.net/mercurial/hg-website",
     "repository_branch": "branch/default",
@@ -133,7 +144,7 @@ html_theme_options = {
         "image_dark": "_static/logo-square-dark.svg",
     },
     "use_download_button": False,
-    # "announcement": "This new Mercurial website is a work in progress!",
+    "announcement": announcement,
     # "home_page_in_toc": True,
     # "show_navbar_depth": 1,
     # "use_edit_page_button": True,
@@ -146,7 +157,24 @@ html_theme_options = {
 # so a file named "default.css" will overwrite the builtin "default.css".
 html_static_path = ["_static"]
 html_css_files = ["hg-custom.css"]
-html_js_files = ["version-icon.js"]
+html_js_files = [
+    "version-icon.js",
+    # Runs in the head, before the page renders, so that a dismissed banner
+    # neither flashes nor shifts the page.
+    (
+        None,
+        {
+            "body": (
+                f'document.documentElement.dataset.hgAnnouncement = "{announcement_id}";'
+                "try {"
+                f' if (localStorage.getItem("hg-announcement-dismissed") === "{announcement_id}")'
+                ' document.documentElement.classList.add("hg-announcement-dismissed");'
+                " } catch (_error) {}"
+            )
+        },
+    ),
+    "announcement.js",
+]
 # the sources of the pages are in the repository
 html_copy_source = False
 html_show_sourcelink = False
