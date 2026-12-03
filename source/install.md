@@ -28,6 +28,27 @@ dnf install mercurial
 ```
 ````
 
+````{tab-item} Rocky Linux
+Add the rpm repository to install the latest Mercurial version.
+
+Either use the config manager:
+```sh
+yum install yum-utils
+yum-config-manager --add-repo https://www.mercurial-scm.org/release/mercurial.repo
+```
+
+Or configure the repo manually in `/etc/yum.repos.d/mercurial.repo`:
+```sh
+curl -LsSf https://www.mercurial-scm.org/release/mercurial.repo > /etc/yum.repos.d/mercurial.repo
+yum makecache
+```
+
+Then install
+```sh
+yum install mercurial
+```
+````
+
 
 ````{tab-item} Arch Linux
 ```sh
