@@ -22,7 +22,10 @@ window.onload = (_event) => {
 };
 
 function displayVersionFor(anchorPoint, url, name, verbose) {
-    window.fetch(url).then((res) => {
+    // The server sends no caching headers, so browsers would otherwise reuse a
+    // stale copy for hours after a release. "no-cache" revalidates every time,
+    // which only costs a 304 when the file has not changed.
+    window.fetch(url, { cache: "no-cache" }).then((res) => {
         if (!res.ok) {
             return Promise.reject(`failed to fetch latest ${name} version`);
         }
