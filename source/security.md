@@ -59,20 +59,24 @@ header-rows: 1
   - [7.2.5](./relnotes/7.2.md)
 * - <a id="HG-SA-2026-004" href="#HG-SA-2026-004">HG-SA-2026-004</a>
   - —
-  - Under embargo, the details will be published with the fix
-  - [7.2.6 (upcoming)](./news/2026/0008-upcoming-7.2.6.md)
+  - Configuration injection, leading to arbitrary and remote code execution, through
+    malformed subrepository URLs in `.hgsub` and through paths given to `hg clone` and
+    `hg share`
+  - [7.2.6](./relnotes/7.2.md)
 * - <a id="HG-SA-2026-003" href="#HG-SA-2026-003">HG-SA-2026-003</a>
   - —
-  - Under embargo, the details will be published with the fix
-  - [7.2.6 (upcoming)](./news/2026/0008-upcoming-7.2.6.md)
+  - Writing through a symlink during a parallel update, bypassing symlink auditing
+  - [7.2.6](./relnotes/7.2.md)
 * - <a id="HG-SA-2026-002" href="#HG-SA-2026-002">HG-SA-2026-002</a>
   - —
-  - Under embargo, the details will be published with the fix
-  - [7.2.6 (upcoming)](./news/2026/0008-upcoming-7.2.6.md)
+  - Integrity check bypass through in-memory cache poisoning when unbundling
+  - [7.2.6](./relnotes/7.2.md)
 * - <a id="HG-SA-2026-001" href="#HG-SA-2026-001">HG-SA-2026-001</a>
   - —
-  - Under embargo, the details will be published with the fix
-  - [7.2.6 (upcoming)](./news/2026/0008-upcoming-7.2.6.md)
+  - Arbitrary code execution and writes outside of the working copy through `.hg` paths
+    and symlinks exported by `hg archive`, `hg cat`, `hg export` and others, and
+    accepted on exchange
+  - [7.2.6](./relnotes/7.2.md)
 * - <a id="HG-SA-2025-002" href="#HG-SA-2025-002">HG-SA-2025-002</a>
   - —
   - Vulnerability in the vendored zstd library, fixed by upgrading to python-zstandard
