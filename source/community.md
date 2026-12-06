@@ -2,6 +2,8 @@
 
 Where to get help, discuss Mercurial and follow its development.
 
+Our [](./code-of-conduct.md) sets the standards for behavior in all official venues.
+
 ## Chat
 
 - **Matrix** (preferred):
