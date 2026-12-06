@@ -10,7 +10,9 @@ Our [](./code-of-conduct.md) sets the standards for behavior in all official ven
   [#mercurial:matrix.org](https://matrix.to/#/#mercurial:matrix.org). This is the main
   channel of the project, any Matrix client can be used to join it.
 - **IRC**: `#mercurial` on [Libera.Chat](https://libera.chat/) (`irc.libera.chat`). This
-  channel is unofficially bridged to the Matrix one.
+  channel is unofficially bridged to the Matrix one. Libera.Chat has
+  [guides section](https://libera.chat/guides/) on its website if you need any help on
+  interacting with IRC.
 
 ## Issue trackers
 
