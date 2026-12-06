@@ -19,6 +19,8 @@ def resolve(text: str, data: HelpData) -> tuple[str | None, bool]:
     extension and possibly followed by an anchor, or None when there is nothing
     to link to. The second value tells if a page should have been found.
 
+    >>> data = help_data()
+
     >>> resolve("commit --amend", data)
     ('help/commands/commit', True)
     >>> resolve("help config.merge-tools", data)
