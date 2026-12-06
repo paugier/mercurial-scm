@@ -81,7 +81,7 @@ find that people will be eager to assume good intent and forgive as long as you 
 their trust.
 
 The enforcement policies listed above apply to all official Mercurial venues; including
-the IRC channel, projects hosted on mercurial-scm.org, events, and all mailing lists
+the chat channels, projects hosted on mercurial-scm.org, events, and all mailing lists
 under mercurial-scm.org. If you wish to use this code of conduct for your own project,
 consider explicitly mentioning your moderation policy or making a copy with your own
 moderation policy so as to avoid confusion.
