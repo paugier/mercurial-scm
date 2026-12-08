@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import functools
 
-from textwrap import dedent
+from textwrap import dedent, indent
 
 from mercurial import (
     commands as hg_commands,
@@ -135,6 +135,10 @@ def _render_topic(ui: uimod.ui, entry) -> Topic:
     # the loader also fills the generated parts of the topic
     body = _str(loader(ui)) if callable(loader) else ""
     body = strip_cli_hints(dedent(body))
+
+    if names[0] == "glossary":
+        # make hg's glossary.rst into Sphinx glossary by adding this directive
+        body = ".. glossary::\n\n" + indent(body, "   ")
 
     rst = [":orphan:\n", heading(_str(title), "#", overline=True), body + "\n"]
     return Topic(
