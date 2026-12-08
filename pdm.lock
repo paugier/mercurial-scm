@@ -5,7 +5,7 @@
 groups = ["default", "dev", "format", "test", "types", "web"]
 strategy = ["inherit_metadata"]
 lock_version = "4.5.1"
-content_hash = "sha256:65e8479d1b9afcfada806a2966411714a892aebe7bd9aa2ad1f41cf6c79e8b84"
+content_hash = "sha256:103c2efbeadeda2a39f1a764545022badfdfe4fc4232bedc648d2663ff0ca117"
 
 [[metadata.targets]]
 requires_python = "==3.11.*"
@@ -461,16 +461,16 @@ files = [
 
 [[package]]
 name = "hg-git"
-version = "1.2.0"
+version = "1.3.0"
 requires_python = ">=3.9"
 summary = "push to and pull from a Git repository using Mercurial"
 groups = ["web"]
 dependencies = [
-    "dulwich<0.23.0,>=0.21.6",
+    "dulwich<2.0.0,>=0.22.1",
 ]
 files = [
-    {file = "hg_git-1.2.0-py3-none-any.whl", hash = "sha256:70dd48341d7611c77f060ded66329cf8e4d86c4aa237e6cc5fd938b22a1d467c"},
-    {file = "hg_git-1.2.0.tar.gz", hash = "sha256:3ebfab364a81b9b565b100b2a9de6676bf03df9ec5cd27772aecf911679ecfc3"},
+    {file = "hg_git-1.3.0-py3-none-any.whl", hash = "sha256:125a409aaa42b2cf0c689145d80a47f664e579e1550169abe9ca330078a3c4a8"},
+    {file = "hg_git-1.3.0.tar.gz", hash = "sha256:5f3ff27a71a642e6144d07c623ceb6b7cf3d5cad924b69d330a41479797d7dea"},
 ]
 
 [[package]]
