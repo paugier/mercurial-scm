@@ -12,8 +12,8 @@ requires_python = "==3.11.*"
 
 [[package]]
 name = "ablog"
-version = "0.11.12"
-requires_python = ">=3.10"
+version = "0.11.13"
+requires_python = ">=3.11"
 summary = "A Sphinx extension that converts any documentation or personal website project into a full-fledged blog."
 groups = ["web"]
 dependencies = [
@@ -22,12 +22,12 @@ dependencies = [
     "invoke>=1.6.0",
     "packaging>=19.0",
     "python-dateutil>=2.8.2",
-    "sphinx>=6.2.0",
+    "sphinx>=7.0.0",
     "watchdog>=2.1.0",
 ]
 files = [
-    {file = "ablog-0.11.12-py3-none-any.whl", hash = "sha256:29228f5126550910b8f7a06a961fb10b6542ed64101c5b4887282555b9582020"},
-    {file = "ablog-0.11.12.tar.gz", hash = "sha256:1e6e1239973382adefc00eacc71125604fbfcb1e768a8a940b25fd078f0cea22"},
+    {file = "ablog-0.11.13-py3-none-any.whl", hash = "sha256:73eb092c2302e441262e202b0e59d7ee78e43e91ab1d8e4aacc4de2f1166d845"},
+    {file = "ablog-0.11.13.tar.gz", hash = "sha256:ae990d2c5c495ced6a33e0ec47d34355b828b81b97b6ad3786f682252d1ad36a"},
 ]
 
 [[package]]
