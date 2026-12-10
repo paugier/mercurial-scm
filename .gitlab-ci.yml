@@ -7,6 +7,8 @@ stages:
 
 variables:
   DOCKER_IMAGE_PATH: registry.heptapod.net:443/mercurial/hg-website/ci/default
+  TTY_COMPATIBLE: 1  # enable Rich’s auto-detection of terminal support
+  TTY_INTERACTIVE: 0  # disable Rich’s interactive terminal mode
 
 image: $DOCKER_IMAGE_PATH:stable
 
@@ -68,6 +70,21 @@ mypy:
     - if: $CI_PIPELINE_SOURCE == "push"
       when: manual
   allow_failure: true
+
+
+check-dependencies:
+  stage: lint
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "schedule"'
+    - if: '$CI_PIPELINE_SOURCE == "push"'
+      when: manual
+  needs:
+    - job: "image:build"
+      optional: true
+  before_script:
+    - pdm sync -G :all
+  script:
+    - COLUMNS=120 pdm outdated --include-sub
 
 
 test:
