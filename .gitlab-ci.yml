@@ -61,8 +61,9 @@ mypy:
   needs:
     - job: "image:build"
       optional: true
-  script:
+  before_script:
     - pdm sync -G web -G test -G types
+  script:
     - pdm run type-check
   rules:
     - if: $CI_PIPELINE_SOURCE == "push"
