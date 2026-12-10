@@ -4,7 +4,7 @@
 [metadata]
 groups = ["default", "dev", "format", "test", "types", "web"]
 strategy = ["inherit_metadata"]
-lock_version = "4.5.1"
+lock_version = "4.6.0"
 content_hash = "sha256:103c2efbeadeda2a39f1a764545022badfdfe4fc4232bedc648d2663ff0ca117"
 
 [[metadata.targets]]
@@ -1745,40 +1745,40 @@ files = [
 
 [[package]]
 name = "types-docutils"
-version = "0.23.0.20261030"
+version = "0.23.0.20261122"
 requires_python = ">=3.10"
 summary = "Typing stubs for docutils"
 groups = ["types"]
 files = [
-    {file = "types_docutils-0.23.0.20261030-py3-none-any.whl", hash = "sha256:1e19e751868a108d2a96b72013fe3aac29d7f0b8737dd0722cbc8c92ce398352"},
-    {file = "types_docutils-0.23.0.20261030.tar.gz", hash = "sha256:cc8fcc4c24320263d54158fc0914464fc9b0210992c5bdd24acf01b273b9adf1"},
+    {file = "types_docutils-0.23.0.20261122-py3-none-any.whl", hash = "sha256:52ead4802c074165c6b45e5d7821dd26acf03f5693d6204106e7fa6e7135fff2"},
+    {file = "types_docutils-0.23.0.20261122.tar.gz", hash = "sha256:70d756960fe059596fabc144b696ef9da89a7ac4468399bb84eab5bc81fb026a"},
 ]
 
 [[package]]
 name = "types-pygments"
-version = "2.21.0.20260819"
+version = "2.21.0.20261122"
 requires_python = ">=3.10"
 summary = "Typing stubs for Pygments"
 groups = ["types"]
 files = [
-    {file = "types_pygments-2.21.0.20260819-py3-none-any.whl", hash = "sha256:85e216770d616db6a7e96fb70c2de9d9f283b746c37edb7768ce645bdbcaddb2"},
-    {file = "types_pygments-2.21.0.20260819.tar.gz", hash = "sha256:68e0cb27115b08b681c843e30a153b5d9850c048e1158623ada36ccd4cf7e89b"},
+    {file = "types_pygments-2.21.0.20261122-py3-none-any.whl", hash = "sha256:2f1a2ee6db3c464d344bd5bb591a2faf7e433f1aa8adc7cd3ae8e529f3f2a5f2"},
+    {file = "types_pygments-2.21.0.20261122.tar.gz", hash = "sha256:05cf2c546f607c89a6ea93b939939a40fe8af277da9084b2d0774e4926002f84"},
 ]
 
 [[package]]
 name = "types-pytz"
-version = "2026.5.0.20261006"
+version = "2026.6.0.20261202"
 requires_python = ">=3.10"
 summary = "Typing stubs for pytz"
 groups = ["types"]
 files = [
-    {file = "types_pytz-2026.5.0.20261006-py3-none-any.whl", hash = "sha256:9e4a893b362a8eed4e10a348c80603ade65bdb3819419e589364afafe2ea08b1"},
-    {file = "types_pytz-2026.5.0.20261006.tar.gz", hash = "sha256:1a522c2ec03aad8d4baaf97105958019ad51704b1e471c882d1c6ccea3e5e64b"},
+    {file = "types_pytz-2026.6.0.20261202-py3-none-any.whl", hash = "sha256:49d7444d98ea031e769b7dbe27475c137e60800c8f8536d869fe9c8ee1249db8"},
+    {file = "types_pytz-2026.6.0.20261202.tar.gz", hash = "sha256:618f17f560cb85ddecde6a3e28c36ae9c860a8cc7f6e2b2b1007f659e3cfa8cf"},
 ]
 
 [[package]]
 name = "types-tinycss2"
-version = "1.5.1.20260414"
+version = "1.5.1.20261122"
 requires_python = ">=3.10"
 summary = "Typing stubs for tinycss2"
 groups = ["types"]
@@ -1786,8 +1786,8 @@ dependencies = [
     "types-webencodings",
 ]
 files = [
-    {file = "types_tinycss2-1.5.1.20260414-py3-none-any.whl", hash = "sha256:534e6b35f6a836c06177a05cbd1eb772735eb4b805698e555a880aae8868482b"},
-    {file = "types_tinycss2-1.5.1.20260414.tar.gz", hash = "sha256:1c2d3765be3cc09878cde54036f47ff896b445a3f2f1b13bf030a87b01d79735"},
+    {file = "types_tinycss2-1.5.1.20261122-py3-none-any.whl", hash = "sha256:dfa48ecb45f410648e067b19036874241b05afc789c0a3452841c5f54e929010"},
+    {file = "types_tinycss2-1.5.1.20261122.tar.gz", hash = "sha256:f9353077443ba13c5a37e9fa86164d8712e0296fb2aed6dce7b146070a06f455"},
 ]
 
 [[package]]
