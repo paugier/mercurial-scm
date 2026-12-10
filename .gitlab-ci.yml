@@ -83,8 +83,11 @@ check-dependencies:
       optional: true
   before_script:
     - pdm sync -G :all
+    - pdm add --dev --frozen-lockfile pip-audit
   script:
     - COLUMNS=120 pdm outdated --include-sub
+    - pdm run pip-audit --strict --aliases on --progress-spinner off
+  allow_failure: true
 
 
 test:
