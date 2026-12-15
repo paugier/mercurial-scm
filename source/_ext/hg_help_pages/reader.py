@@ -292,6 +292,11 @@ def collect() -> HelpData:
         )
         extensions.append(extension)
 
+    # commands added by the extensions
+    for extension in extensions:
+        for command in extension.commands:
+            category = command.category or hg_help.registrar.command.CATEGORY_NONE
+            by_category.setdefault(category, []).append(command)
     # sorting commands by category
     command_categories = [
         (_str(hg_help.CATEGORY_NAMES[category]), by_category.pop(category))
