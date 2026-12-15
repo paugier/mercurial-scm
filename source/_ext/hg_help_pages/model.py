@@ -90,10 +90,8 @@ class HelpData:
 
     @property
     def commands(self) -> list[Command]:
-        """All the commands, the ones of the extensions included."""
+        """All the commands as a list."""
         result = [c for _, cmds in self.command_categories for c in cmds]
-        for extension in self.extensions:
-            result.extend(extension.commands)
         return result
 
     @property
