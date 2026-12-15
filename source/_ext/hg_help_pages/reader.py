@@ -268,17 +268,8 @@ def collect() -> HelpData:
             by_category.setdefault(category, []).append(command)
         else:
             hidden.append(command)
-    command_categories = [
-        (_str(hg_help.CATEGORY_NAMES[category]), by_category.pop(category))
-        for category in hg_help.CATEGORY_ORDER
-        if category in by_category
-    ]
-    # categories unknown to `CATEGORY_ORDER`
-    for category, commands in sorted(by_category.items()):
-        command_categories.append((_str(category), commands))
-    if hidden:
-        command_categories.append(("Deprecated and other commands", hidden))
 
+    # global command options
     global_options = options_rst(
         _str(
             hg_help.optrst(
@@ -315,7 +306,7 @@ def collect() -> HelpData:
     finally:
         load_output = _str(ui.popbuffer())
     loaded = dict(hg_extensions.extensions(ui))
-    core_pages = {c.page for _, commands in command_categories for c in commands}
+    core_pages = {c.page for commands in by_category.values() for c in commands}
     extensions = []
     warnings = []
     for name in names:
@@ -340,6 +331,18 @@ def collect() -> HelpData:
             undocumented,
         )
         extensions.append(extension)
+
+    # sorting commands by category
+    command_categories = [
+        (_str(hg_help.CATEGORY_NAMES[category]), by_category.pop(category))
+        for category in hg_help.CATEGORY_ORDER
+        if category in by_category
+    ]
+    # categories unknown to `CATEGORY_ORDER`
+    for category, commands in sorted(by_category.items()):
+        command_categories.append((category, commands))
+    if hidden:
+        command_categories.append(("Deprecated and other commands", hidden))
 
     # topics added by the extensions
     for category, extension_topics in read_topics(known_topics).items():
