@@ -36,10 +36,9 @@ from .rst import (
 # website. They are dependencies of the website (see pyproject.toml). They are
 # listed first, in this order, on the page of the extensions.
 #
-# hg-git (`hggit`) does not support the latest Mercurial yet: it cannot be
-# loaded, so it has currently no help page and the build only warns about it.
-# Its help pages will be back, without any change here, once a version of
-# hg-git supporting the latest Mercurial is released and locked in pdm.lock.
+# If any extension is not currently compatible with the new Mercurial version,
+# it can still be listed here, but we won't be able to build its help page, and
+# the build will emit a warning about the extension being incompatible.
 THIRD_PARTY_EXTENSIONS = ("topic", "evolve", "hggit")
 
 # Show the options flagged as deprecated, experimental or advanced, as
