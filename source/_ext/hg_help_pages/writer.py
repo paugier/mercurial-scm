@@ -16,9 +16,15 @@ def _index(title: str, data: HelpData, categories, directory: str) -> list[str]:
     md = [f"# {title}\n", f"Documentation of Mercurial {data.version}.\n"]
     for category, items in categories:
         md.append("```{rubric} " + category + "\n```")
-        for item in items:
-            description = item.summary if isinstance(item, Command) else item.title
-            md.append(f"- [{item.name}](./{directory}/{item.page}.rst): {description}")
+        for item in sorted(items, key=lambda item: item.name):
+            line = f"- [{item.name}](./{directory}/{item.page}.rst): "
+            if isinstance(item, Command):
+                line += item.summary
+                if item.extension:
+                    line += f" ([{item.extension} extension](extensions/{item.extension}.rst))"
+            else:
+                line += item.title
+            md.append(line)
         md.append("")
     return md
 
