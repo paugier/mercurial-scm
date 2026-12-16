@@ -19,7 +19,7 @@ class Command:
     aliases: list[str]
     summary: str
     category: str | None
-    rst: str
+    rst: str = field(repr=False)
     # name of the extension providing the command, None for core commands
     extension: str | None = None
 
@@ -36,7 +36,7 @@ class Topic:
     aliases: list[str]
     title: str
     category: str
-    rst: str
+    rst: str = field(repr=False)
 
     @property
     def page(self) -> str:
@@ -49,7 +49,7 @@ class Extension:
 
     name: str
     summary: str
-    rst: str
+    rst: str = field(repr=False)
     commands: list[Command] = field(default_factory=list)
 
     @property
