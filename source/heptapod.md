@@ -244,5 +244,5 @@ Example actions that could be useful to script:
 
 - automatically rebase and "merge" series with enough "approvals".
 
-[^1]: Please note that we may change this automatic-CI-on-push policy in the future if the
-    stress on the CI is too large, restricting it to Merge Requests only.
+[^1]: Please note that we may change this automatic-CI-on-push policy in the future if
+    the stress on the CI is too large, restricting it to Merge Requests only.
