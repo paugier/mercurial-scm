@@ -66,6 +66,11 @@ span[id$="-badge-marker"] {
     display: none;
 }
 
+.hg-changeset {
+    /* Copy from <pre> style from the theme to match font selection */
+    font-family: var(--pst-font-family-monospace);
+}
+
 /* The theme makes the sticky sidebars as tall as the window, which pushes their
    bottom out of view while the banner is visible above them. */
 .bd-sidebar-primary {
