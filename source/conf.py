@@ -39,6 +39,8 @@ extensions = [
     # generates the pages of `hg help` in source/help
     "hg_help_pages",
     "sphinx_hg",
+    # adds extra hg documentation roles to source files (e.g. release notes)
+    "hg_extra_roles",
     # lists the release notes, the older ones on an archive page
     "relnotes_toctree",
     "ablog",
