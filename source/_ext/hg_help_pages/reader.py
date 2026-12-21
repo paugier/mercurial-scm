@@ -49,6 +49,33 @@ from .rst import (
 # the build will emit a warning about the extension being incompatible.
 THIRD_PARTY_EXTENSIONS = ("topic", "evolve", "hggit")
 
+# Extensions that have commands that we want to show in the index. We do build
+# pages for commands from other extensions, but such commands will not appear
+# in the big list.
+PROMINENT_EXTENSIONS = frozenset(
+    [
+        "absorb",
+        "blackbox",
+        "evolve",
+        "fix",
+        "gpg",
+        "hggit",
+        "histedit",
+        "narrow",
+        "rebase",
+        "share",
+        "topic",
+    ]
+)
+
+# Commands that aren't hidden by any other rules, but probably should be.
+HIDE_COMMANDS = frozenset(
+    [
+        "gdown",
+        "gup",
+    ]
+)
+
 # Show the options flagged as deprecated, experimental or advanced, as
 # `hg help --verbose` does.
 VERBOSE_OPTIONS = True
@@ -333,7 +360,13 @@ def collect() -> HelpData:
 
     # commands added by the extensions
     for extension in extensions:
+        if extension.name not in PROMINENT_EXTENSIONS:
+            # don't add commands from less prominent extensions to the index
+            continue
         for command in extension.commands:
+            if command.name in HIDE_COMMANDS:
+                # don't add these commands to the index
+                continue
             category = command.category or hg_help.registrar.command.CATEGORY_NONE
             by_category.setdefault(category, []).append(command)
     # sorting commands by category
