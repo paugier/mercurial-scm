@@ -90,8 +90,17 @@ class HelpData:
 
     @property
     def commands(self) -> list[Command]:
-        """All the commands as a list."""
+        """All the commands, the ones of the extensions included."""
         result = [c for _, cmds in self.command_categories for c in cmds]
+        for extension in self.extensions:
+            for command in extension.commands:
+                # Here we look up Command instances by identity, not by page or
+                # name attribute or object hash, because we want to detect
+                # having the same exact object in extension.commands and in
+                # command_categories. (Not using object hash is also the reason
+                # we don't use set() for the result.)
+                if command not in result:
+                    result.append(command)
         return result
 
     @property
