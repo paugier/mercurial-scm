@@ -91,12 +91,14 @@ pages:
     - pdm build-site
     - mkdir -p public/$CI_COMMIT_REF_NAME
     - rsync -rvc --delete build/html/* public/$CI_COMMIT_REF_NAME/
-    # This directory can become too large leading to error.
-    # It can be purged with the bottom "Clear runner caches"
-    # in https://foss.heptapod.net/mercurial/hg-website/-/pipelines
     - ls public
     - echo "CI_COMMIT_REF_NAME="$CI_COMMIT_REF_NAME
-    - echo See https://mercurial.pages.heptapod.net/hg-website/$CI_COMMIT_REF_NAME
+    # Each deployment replaces the whole Pages site, so we link to the job
+    # artifacts, which are kept separately for every branch and topic.
+    - echo "This build:"
+    - echo "  https://mercurial.pages.heptapod.net/-/hg-website/-/jobs/$CI_JOB_ID/artifacts/public/$CI_COMMIT_REF_NAME/index.html"
+    - echo "Latest successful pipeline of $CI_COMMIT_REF_NAME:"
+    - echo "  $CI_PROJECT_URL/-/jobs/artifacts/$CI_COMMIT_REF_NAME/file/public/$CI_COMMIT_REF_NAME/index.html?job=pages"
   artifacts:
     name: "$CI_COMMIT_REF_NAME"
     paths:
